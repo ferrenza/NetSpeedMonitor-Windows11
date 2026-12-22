@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="148" viewBox="0 0 640 148" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14171D"/>
+      <stop offset="100%" stop-color="#101318"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="88" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1F242D"/>
+      <stop offset="100%" stop-color="#171A21"/>
+    </linearGradient>
+    <linearGradient id="barAmber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#EA8C00"/>
+    </linearGradient>
+    <linearGradient id="barBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="barGreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4ADE80"/>
+      <stop offset="100%" stop-color="#16A34A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle dark card (looks crisp on both GitHub Light and Dark themes) -->
+  <rect x="0.75" y="0.75" width="638.5" height="146.5" rx="18" fill="url(#bg)" stroke="#2A303B" stroke-width="1.5"/>
+
+  <!-- Refined 3-bar NetSpeedMonitor icon mark -->
+  <g transform="translate(36, 30)">
+    <rect x="0" y="0" width="88" height="88" rx="20" fill="url(#tile)" stroke="#303846" stroke-width="1.25"/>
+    <!-- Three iconic bars (amber, blue, green) -->
+    <rect x="19" y="42" width="13" height="27" rx="4.5" fill="url(#barAmber)"/>
+    <rect x="37.5" y="21" width="13" height="48" rx="4.5" fill="url(#barBlue)"/>
+    <rect x="56" y="30" width="13" height="39" rx="4.5" fill="url(#barGreen)"/>
+    <!-- Subtle baseline -->
+    <rect x="17" y="72" width="54" height="2" rx="1" fill="#3B4454" opacity="0.7"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="150" y="69" fill="#F3F4F6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="38" font-weight="600" letter-spacing="-0.6">NetSpeedMonitor</text>
+
+  <!-- Subtle divider + Windows 11 line -->
+  <g transform="translate(151, 86)">
+    <!-- Minimal Windows 11 4-pane mark -->
+    <rect x="0" y="2" width="6.5" height="6.5" rx="1" fill="#60A5FA"/>
+    <rect x="8" y="2" width="6.5" height="6.5" rx="1" fill="#60A5FA"/>
+    <rect x="0" y="10" width="6.5" height="6.5" rx="1" fill="#60A5FA"/>
+    <rect x="8" y="10" width="6.5" height="6.5" rx="1" fill="#60A5FA"/>
+    <text x="24" y="14" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" letter-spacing="0.1">Windows 11</text>
+    <circle cx="122" cy="9.5" r="2" fill="#475569"/>
+    <text x="134" y="14" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">2.5.4.0 x64</text>
+  </g>
+
+  <!-- Minimal live-style speed indicator accent on far right -->
+  <g transform="translate(502, 54)" opacity="0.95">
+    <rect x="0" y="0" width="104" height="40" rx="9" fill="#1A1F28" stroke="#2D3543" stroke-width="1"/>
+    <text x="12" y="16.5" fill="#94A3B8" font-family="Consolas, 'Cascadia Mono', monospace" font-size="10.5">U:</text>
+    <text x="92" y="16.5" text-anchor="end" fill="#E2E8F0" font-family="Consolas, 'Cascadia Mono', monospace" font-size="10.5">69.0 kb/s</text>
+    <text x="12" y="30" fill="#94A3B8" font-family="Consolas, 'Cascadia Mono', monospace" font-size="10.5">D:</text>
+    <text x="92" y="30" text-anchor="end" fill="#E2E8F0" font-family="Consolas, 'Cascadia Mono', monospace" font-size="10.5">462 kb/s</text>
+  </g>
+</svg>

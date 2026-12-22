@@ -1,8 +1,20 @@
-# NetSpeedMonitor 2.5.4.0 x64 for Windows 11
+<p align="center">
+  <img src="assets/logo.svg" alt="NetSpeedMonitor for Windows 11" width="640" />
+</p>
 
-> **Binary Releases Only** — This repository provides ready-to-use Windows 11 compatibility releases (no source code hosted here).
+<p align="center">
+  <a href="https://github.com/ferrenza/NetSpeedMonitor-Windows11/releases/latest">
+    <img src="https://img.shields.io/badge/release-v2.5.4.0--win11-2563EB?style=flat-square&labelColor=181C24" alt="Latest Release" />
+  </a>
+  <img src="https://img.shields.io/badge/OS-Windows%2011-0078D4?style=flat-square&labelColor=181C24" alt="Windows 11" />
+  <img src="https://img.shields.io/badge/arch-x64-475569?style=flat-square&labelColor=181C24" alt="x64" />
+  <img src="https://img.shields.io/badge/distribution-binary%20releases-16A34A?style=flat-square&labelColor=181C24" alt="Binary Releases Only" />
+</p>
 
-Download the latest build from **[Releases](https://github.com/ferrenza/NetSpeedMonitor-Windows11/releases/latest)**.
+<p align="center">
+  Classic <b>NetSpeedMonitor 2.5.4.0 x64</b> ported cleanly to Windows 11 — no Explorer injection, no third-party taskbar tools.<br/>
+  <a href="https://github.com/ferrenza/NetSpeedMonitor-Windows11/releases/latest"><b>Download Latest Release →</b></a>
+</p>
 
 ---
 
