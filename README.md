@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ferrenza/NetSpeedMonitor-Windows11/releases/latest">
-    <img src="https://img.shields.io/badge/release-v2.5.4.0--win11-2563EB?style=flat-square&labelColor=181C24" alt="Latest Release" />
+    <img src="https://img.shields.io/badge/release-v2.5.4.0--win11.1-2563EB?style=flat-square&labelColor=181C24" alt="Latest Release" />
   </a>
   <img src="https://img.shields.io/badge/OS-Windows%2011-0078D4?style=flat-square&labelColor=181C24" alt="Windows 11" />
   <img src="https://img.shields.io/badge/arch-x64-475569?style=flat-square&labelColor=181C24" alt="x64" />
@@ -81,7 +81,7 @@ This port bundles the **exact, unmodified** `nsm.dll` (`core_dll_601_x64` from t
 
 ---
 
-## SHA-256 Checksums (`v2.5.4.0-win11`)
+## SHA-256 Checksums (`v2.5.4.0-win11.1`)
 
 | File | SHA-256 |
 | --- | --- |
