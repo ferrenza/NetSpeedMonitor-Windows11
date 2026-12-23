@@ -63,7 +63,8 @@ This port bundles the **exact, unmodified** `nsm.dll` (`core_dll_601_x64` from t
 2. **Portable mode**: run `NetSpeedMonitor.exe` (keep `nsm.dll` in the same folder).
    - First launch opens the original **Welcome to NetSpeedMonitor** setup dialog (Language, Network Interface, SQLite Traffic Logging). Click **Save** and it appears directly on the taskbar.
    - Subsequent launches start immediately on the taskbar.
-3. **Permanent install** *(optional)*: run `Install.bat` to install into `C:\Program Files\NetSpeedMonitor` with a Start Menu shortcut, Installed Apps entry, and optional *Start with Windows*.
+   - **Auto-start after restart / shutdown**: in portable mode it does **not** add itself to startup automatically — right-click the speed readout → **Windows 11 Options** → **Start with Windows** to enable it. *(Note: don't move or delete the folder afterwards, or use `Install.bat` below.)*
+3. **Permanent install** *(recommended)*: run `Install.bat` to install into `C:\Program Files\NetSpeedMonitor` with a Start Menu shortcut, Installed Apps entry, and optional *Start with Windows* prompt (`Y` recommended). Launches non-elevated via Explorer.
 4. **How to turn off / pause** (since Windows 11 has no taskbar *Toolbars* toggle):
    - **Close completely**: right-click the speed readout → **Close** (or run `NetSpeedMonitor.exe --exit`).
    - **Pause / resume**: right-click the speed readout → **Monitoring Off** / **Monitoring On** (or double-click it).
@@ -84,8 +85,8 @@ This port bundles the **exact, unmodified** `nsm.dll` (`core_dll_601_x64` from t
 
 | File | SHA-256 |
 | --- | --- |
-| `NetSpeedMonitor_2.5.4.0_x64_Win11.zip` | `BB561426A15550FCBFB05333689503D0F8FC66B459BA9A0E0BF51B2E3CF33505` |
-| `NetSpeedMonitor.exe` | `24124FF3E0407BAF8422886908328FF92EDFF59674AF74BC14BC42DB766E8C9A` |
+| `NetSpeedMonitor_2.5.4.0_x64_Win11.zip` | `32880260EE56F8C2C6CFEA8250E53333D85B94D62644683DB61EE6339B881F31` |
+| `NetSpeedMonitor.exe` | `CB62576A82EE1D70118E4A839C844E309C35A215831296E3317A27A03F0AA817` |
 | `nsm.dll` *(original `core_dll_601_x64`)* | `D6107CF230994470AB64E47EBAC067FA6205F46DA4FD40BA49A993238C8A1DE4` |
 
 ---
@@ -95,7 +96,8 @@ This port bundles the **exact, unmodified** `nsm.dll` (`core_dll_601_x64` from t
 Port kompatibilitas **NetSpeedMonitor 2.5.4.0 x64** untuk **Windows 11** (khusus **Releases** binary, tanpa source code di repo ini).
 - Tidak perlu ExplorerPatcher / StartAllBack dan tidak inject ke `explorer.exe`.
 - Pakai `nsm.dll` asli tanpa modifikasi biner — semua fitur & dialog 100% sama persis.
-- Download `NetSpeedMonitor_2.5.4.0_x64_Win11.zip` di halaman **[Releases](https://github.com/ferrenza/NetSpeedMonitor-Windows11/releases/latest)**, ekstrak, lalu jalankan `NetSpeedMonitor.exe` (atau `Install.bat` untuk install permanen).
+- Download `NetSpeedMonitor_2.5.4.0_x64_Win11.zip` di halaman **[Releases](https://github.com/ferrenza/NetSpeedMonitor-Windows11/releases/latest)**, ekstrak seluruh isinya, lalu jalankan `NetSpeedMonitor.exe` (atau **`Install.bat`** agar terpasang permanen ke `Program Files` + opsi otomatis jalan saat boot).
+- **Supaya tetap nyala setelah restart/shutdown:** di mode portable, aktifkan **Windows 11 Options → Start with Windows** (atau tekan `Y` saat memakai `Install.bat`).
 - Klik kanan angka speed di taskbar untuk membuka **Configuration**, **Data Traffic**, **Connections**, **Windows 11 Options**, atau **Close**.
 
 ---
